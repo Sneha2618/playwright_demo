@@ -1,0 +1,5 @@
+Commands
+1) npm init playwright@latest => Install playwright
+2) npx playwright test --ui   => UI mode execution
+3) npx playwright test        => Headless mode execution
+4) npx playwright show-report => report
